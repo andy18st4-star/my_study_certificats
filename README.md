@@ -4,4 +4,6 @@
 
 ![title1](img/cert_Semenihin_test.jpg)
 
+## 2. Удостоверение Информационная Безопасность:
+
 ![rtk](img/cert_andy_IS.jpg)
